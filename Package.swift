@@ -1,7 +1,7 @@
 // swift-tools-version: 6.1
 import PackageDescription
 
-let checksumForAreebaIDV = "275c79907536addda665310f222442dada8588545c3863c4650e09b940a79207"
+let checksumForAreebaIDV = "e9ca8659768c5b3ca95f67adc6618c1ee036f6ded7c6da495f8987e1f9e3a093"
 
 let idwiseSDKVersion = "5.5.2"
 
@@ -9,7 +9,7 @@ let idwiseSDKVersion = "5.5.2"
 let package = Package(
     name: "AreebaIDVSDK",
     platforms: [
-        .iOS(.v13)
+        .iOS(.v16)
     ],
     products: [
         .library(
@@ -23,7 +23,7 @@ let package = Package(
     targets: [
         .binaryTarget(
                    name: "AreebaIDV",
-                   url: "https://www.dropbox.com/scl/fi/cgxnpyreal1j59gfa75u6/AreebaIDV.xcframework.zip?rlkey=62fdkw6mpxx2c3qco780jadbo&st=6je8p45s&dl=1",
+                   url: "https://github.com/Areeba-SAL/areebaidv-ios-sdk/raw/master/Binary/AreebaIDV.xcframework.zip",
                    checksum: checksumForAreebaIDV
                ),
         .target(
