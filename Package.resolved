@@ -1,13 +1,22 @@
 {
-  "originHash" : "55266b9977b57744461a1639ad8af291e88f090ec7121db7b8cbef623b6c4408",
+  "originHash" : "9f485fe36edf88f4b4bc093ed4667d98390a173bd3da22e5a73164f192cb4c83",
   "pins" : [
     {
       "identity" : "idwise-ios-sdk",
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/idwise/idwise-ios-sdk.git",
       "state" : {
-        "revision" : "a95f1fa7542e122ccd1d096c11a7caa7e5dd385e",
-        "version" : "5.5.2"
+        "revision" : "eb3bb0137478037e20bab22d68416373e8b805b2",
+        "version" : "6.9.7"
+      }
+    },
+    {
+      "identity" : "openssl",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/krzyzanowskim/OpenSSL.git",
+      "state" : {
+        "revision" : "7405324f9b1a64a79e5fa3660d2eda901d1337f2",
+        "version" : "3.3.1000"
       }
     }
   ],
